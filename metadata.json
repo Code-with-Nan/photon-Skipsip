@@ -1,0 +1,6 @@
+{
+  "name": "SkipSip",
+  "description": "Turn everyday skipped impulses into leveled-up dreams with an AI-powered savings saga.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
